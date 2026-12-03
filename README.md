@@ -1,29 +1,32 @@
 
 # Patient Continuous Monitoring and Treatment for Chronic Heart Disease
 
-## Introduction
-This project focuses on continuous patient monitoring and treatment support for people with chronic heart disease.
+## 1. Introduction
+This project focuses on continuous patient monitoring and treatment support for patients with chronic heart disease.
 
-## Objective
-To develop a system that helps monitor patient health continuously and supports timely medical attention.
+## 2. Objective
+To develop a system that supports continuous monitoring of patient health and helps identify changes in patient condition.
 
-## Project Components
-- Heart rate sensor,Temperature sensor, Spo2 sensor, Blood flow sensor
-- ESP32 is main controller
-- For abnormal conditions alert will be given
-- Treatment reminders also given
+## 3. Problem Statement
+Patients with chronic heart disease may require regular monitoring of their health condition. This project aims to support continuous monitoring.
 
-## Working Principle
-The system collects patient health parameters through monitoring components and helps observe changes in patient condition.
+## 4. Components Used
+(Add the actual hardware components used in our project.)
 
-## Innovation
-The project aims to combine continuous monitoring with treatment support for chronic heart disease patients.
+## 5. Block Diagram
+(Refer to the uploaded project block diagram.)
 
-## Project Status
+## 6. Working Principle
+(Add the actual working process of the project.)
+
+## 7. Innovation
+(Add the innovation explained in your college project review.)
+
+## 8. Project Status
 Currently under development.
 
-## Future Scope
-- Improved patient monitoring
-- Better health data tracking
-- Potential remote monitoring
+## 9. Future Scope
+(Add the future improvements planned for the project.)
 
+## 10. Project Documentation
+Refer to the uploaded presentation and project PDF.
