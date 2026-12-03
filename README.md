@@ -8,10 +8,10 @@ This project focuses on continuous patient monitoring and treatment support for 
 To develop a system that helps monitor patient health continuously and supports timely medical attention.
 
 ## Project Components
-- [Add your actual sensors]
-- [Add your actual controller]
-- [Add your actual display]
-- [Add other components]
+- Heart rate sensor,Temperature sensor, Spo2 sensor, Blood flow sensor
+- ESP32 is main controller
+- For abnormal conditions alert will be given
+- Treatment reminders also given
 
 ## Working Principle
 The system collects patient health parameters through monitoring components and helps observe changes in patient condition.
